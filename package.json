@@ -1,0 +1,11 @@
+{
+  "name": "dap-acceptance",
+  "private": true,
+  "description": "Disposable product for the dev-automation-pipeline acceptance test (invoice tracker).",
+  "workspaces": ["apps/api", "apps/web", "tests/e2e"],
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "test": "npm test --workspace apps/api && npm test --workspace apps/web"
+  },
+  "engines": { "node": ">=22" }
+}

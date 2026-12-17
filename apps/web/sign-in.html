@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sign in · Acme Invoices</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <h1>Sign in</h1>
+  <form data-testid="sign-in-form">
+    <label>E-mail <input data-testid="email-input" type="email" autocomplete="username" required></label>
+    <label>Password <input data-testid="password-input" type="password" autocomplete="current-password" required></label>
+    <button data-testid="sign-in-button" type="submit">Sign in</button>
+    <p data-testid="sign-in-error" hidden></p>
+  </form>
+  <script type="module" src="src/sign-in-page.js"></script>
+</body>
+</html>
