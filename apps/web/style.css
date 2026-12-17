@@ -3,3 +3,6 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid #d9e2ec; padding: .5rem; text-align: left; }
 form { display: grid; gap: .75rem; max-width: 20rem; }
 [data-testid="sign-in-error"] { color: #b42318; }
+[data-testid="status-filter"] { display: flex; gap: .5rem; margin-bottom: 1rem; }
+[data-testid="status-filter"] button { padding: .375rem .75rem; border: 1px solid #cbd2d9; border-radius: .25rem; background: #fff; color: #1f2933; cursor: pointer; }
+[data-testid="status-filter"] button[aria-pressed="true"] { background: #1f2933; border-color: #1f2933; color: #fff; }

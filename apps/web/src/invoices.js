@@ -6,3 +6,8 @@ export function formatAmount(cents) {
 export function totalOpen(invoices) {
   return invoices.filter((i) => i.status !== 'paid').reduce((sum, i) => sum + i.amountCents, 0);
 }
+
+export function filterByStatus(invoices, status) {
+  if (!status || status === 'all') return invoices;
+  return invoices.filter((i) => i.status === status);
+}
